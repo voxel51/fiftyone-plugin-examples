@@ -41,7 +41,7 @@ repos:
             plugins/skeleton/dist/index.umd.js
           )$
   - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.50.0
+    rev: v0.50.1
     hooks:
       - id: markdownlint
       - id: markdownlint-fix
